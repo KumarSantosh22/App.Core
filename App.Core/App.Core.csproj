@@ -6,7 +6,7 @@
 		<Nullable>enable</Nullable>
 
 		<!-- NuGet Package Metadata -->
-		<PackageId>App.Core</PackageId>
+		<PackageId>Santosh.App.Core</PackageId>
 		<Version>1.0.0</Version>
 		<Authors>Santosh Kumar</Authors>
 		<Description>A core library for .NET applications</Description>
