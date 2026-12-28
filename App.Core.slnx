@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="cmd.ps1" />
+    <File Path="LICENCE" />
+    <File Path="publish.ps1" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="App.Core/App.Core.csproj" />
+</Solution>
